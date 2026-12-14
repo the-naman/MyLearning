@@ -1,13 +1,8 @@
-# Python Projects
+# Python
 
-Personal Python learning environment and scripts.
-
-
-## Structure
-
-| Folder | Purpose |
+| Folder | What it holds |
 |---|---|
-| Scripts/ | Standalone Python scripts |
-| notebooks/ | Jupyter notebooks |
-| Web/ | Web scraping / APIs |
-| ML/ | Machine learning projects |
+| `Python By Barra/My Notes/` | Python basics, one notebook per topic: introduction, strings, numbers, logic and operators, conditional statements, loops, data structures |
+| `Scripts/` | Small standalone scripts (`hello.py` checks the Python setup) |
+
+Open the notebooks in VS Code or JupyterLab with Python 3.
